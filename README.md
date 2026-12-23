@@ -4,9 +4,9 @@ Three free, original digital wraps for Tesla Paint Shop, for the Model Y (2025+)
 
 **These are image files for the car on your screen and in the Tesla app. They are not vinyl wraps and do not change your real paint.**
 
-![Base Camp shown on a Model Y in the Tesla app](art/on_car.jpg)
+![Base Camp shown on a Model Y touchscreen](art/on_car.jpg)
 
-*Base Camp on a real Model Y, as shown in the Tesla app. The mirrors and rear text have been adjusted since.*
+*Base Camp on the touchscreen of my own Model Y.*
 
 | Mockup | Design | Download |
 | --- | --- | --- |
