@@ -26,7 +26,7 @@ Pick the file that matches your trim. The two trims use different bumper shapes.
 
 ## Want one made for your Tesla?
 
-I also design custom digital wraps for Model 3, Y, S, X and Cybertruck. See my Etsy shop, [GaerGuides](https://www.etsy.com/shop/GaerGuides).
+I also design custom digital wraps for Model 3, Y, S, X and Cybertruck. See my Etsy shop, [GaerGuides](https://gaerguides.etsy.com).
 
 ## Good to know
 
